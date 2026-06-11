@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Background gradient like Instagram dark UI */
+.bg {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1f2937, #0b0f1a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass effect card */
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Titles */
+.title {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #b0b3b8;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(45deg, #ff4d4d, #6c63ff);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.btn.alt {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+}
+
+/* Cards like Instagram posts */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
